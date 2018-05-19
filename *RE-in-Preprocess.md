@@ -19,7 +19,7 @@ There is problems described in next header
 **2-5. find the first point footnote when there is a footnote continuous two pages and you want distinguish content part and footnote part of a page** 
 [[https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/re-preprocess-5.png|alt=octocat]]
 
-**2-6. Clear out footnote indices in content
+**2-6. Clear out footnote indices in content**
 [[https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/re-preprocess-6.png|alt=octocat]]
   
 **2-7. Get and remove authors**  
