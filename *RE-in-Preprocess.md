@@ -1,6 +1,6 @@
 # 1. Step-by-step demo
 [Demo-Preprocess.ipynb](https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/Demo-Preprocess.ipynb)  
-Download it and open with jupyter notebook~
+Download it and open it with jupyter notebook~
 
 # 2. Regular Expressions
 There is problems described in next header
