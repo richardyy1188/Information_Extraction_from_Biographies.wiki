@@ -22,10 +22,10 @@
 [[https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/re-preprocess-5.png|alt=octocat]]
 
 **6. Clear out footnote indices in content
-[[https://github.com/frankie8518/Summarize_People/blob/master/Images/re-preprocess-6.png|alt=octocat]]
+[[https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/re-preprocess-6.png|alt=octocat]]
   
 **7. Get and remove authors**  
-[[https://github.com/frankie8518/Summarize_People/blob/master/Images/re-preprocess-7.png|alt=octocat]]
+[[https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/re-preprocess-7.png|alt=octocat]]
   
 **8. Get and remove Alias, Birth, Death** 
-[[https://github.com/frankie8518/Summarize_People/blob/master/Images/re-preprocess-8.png|alt=octocat]]
+[[https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/re-preprocess-8.png|alt=octocat]]
