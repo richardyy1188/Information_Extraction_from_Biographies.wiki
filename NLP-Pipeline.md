@@ -1,0 +1,1 @@
+[[https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/NLP%20Pipeline.png]]
