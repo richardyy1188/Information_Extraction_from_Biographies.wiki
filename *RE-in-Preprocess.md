@@ -45,4 +45,6 @@ Haven't seen this case really, but we can imaginate it.
 ## 3-3. Others
 **3-3-1. Broken English**  
 Haven't come up with a good idea to deal with it...  
+I try to use dictionary to check every possible concatenation of broken english, but it's not possible to figure out what is we want,  
+e.g. I want `Association` but I may get `As` first because `As` is also in dictionary and become `As socia...`   
 [[https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/error3.png|alt=octocat]]
