@@ -1,5 +1,4 @@
-# Home
-
+# Structure
 * [[NLP Pipeline]]
 * [[Directory Structure]]
 
