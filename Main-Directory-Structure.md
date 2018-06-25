@@ -1,5 +1,5 @@
 ```
-.
+. # Root of project, where all main python scripts in
 ├── DataBase # store output of every stage in pipeline
 │   ├── tmp # Miscellaneous
 │   ├── raw_txt
