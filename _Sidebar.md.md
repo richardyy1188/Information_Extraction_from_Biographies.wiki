@@ -1,6 +1,6 @@
 # Structure
 * [[NLP Pipeline]]
-* [[Directory Structure]]
+* [[Main Directory Structure]]
 
 # Regular Expression
 * [[RE in ConvertAndExtract]]
