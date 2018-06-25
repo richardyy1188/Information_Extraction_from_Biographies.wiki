@@ -13,4 +13,4 @@
 └── Tools # Some supplemental materials which program need to generate more accurate result
     └── Get-Tools # Python crowlers to get some of supplemental materials
 ```
-Generate from `tree -d .` (`-d` means directories only)
+Generate by command `tree -d .` (`-d` means directories only)
