@@ -1,5 +1,5 @@
 # Structure
-* [[NLP Pipeline]]
+* [[NLP Pipeline & Pipeline]]
 * [[Main Directory Structure]]
 
 # Regular Expression
