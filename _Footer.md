@@ -1,1 +1,0 @@
-we prepend book name and start page to output txt's name because of biographees with the same names.
