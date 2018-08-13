@@ -3,6 +3,7 @@ Identify start page and end page of biographies to extract each of them as txt r
 
 # Process
 ## 1. extract index as txt  
+take 政治與經濟篇 as example, below is part of the result
 ```
 ...
 
