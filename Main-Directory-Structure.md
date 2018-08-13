@@ -1,13 +1,13 @@
 ```
 . # Root of project, where all main python scripts in
-├── DataBase # store output of every stage in pipeline
+├── DataBase # store output (directories will appear after first successful execution)
 │   ├── tmp # Miscellaneous
 │   ├── raw_txt
 │   ├── mature_txt
 │   ├── ner_result
 │   ├── cooccurrence
 │   ├── relation
-│   ├── chronological-table
+│   ├── timeline
 │   └── graph
 ├── Explanation-Material # Screenshots and jupyter notebook to demo and explanate my code
 └── Tools # Some supplemental materials which program need to generate more accurate result
