@@ -11,7 +11,3 @@
 * [[Weighted Cooccurrence Rank]]
 * [[Graph]]
 * [[Automatic Timeline Generation]]
-
-# Regular Expression
-* [[RE in ConvertAndExtract]]
-* [[*RE in Preprocess]]
