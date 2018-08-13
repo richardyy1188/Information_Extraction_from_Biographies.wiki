@@ -1,1 +1,1 @@
-[[https://github.com/frankie8518/Summarize_People/blob/master/Explanation-Material/NLP%20Pipeline.png]]
+[[https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/Pipeline%20%26%20Dataflow.jpg]]
