@@ -1,6 +1,7 @@
 # biographies
 ```
-Name       
+Name    
+EnglishName   
 Birth
 Death
 Hometown
