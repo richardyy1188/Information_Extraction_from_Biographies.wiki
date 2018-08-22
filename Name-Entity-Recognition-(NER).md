@@ -9,7 +9,8 @@ overview
 Use as many NER tools as we can, to increase recall of NER.  
 + Stanford CoreNLP: `PERSON` tag from NER output  
 + Jieba: `nr` tag from pos output  
-
+  We can provide people's names at appendix as user-defined dictionary to Jieba to increase the possibility that Jieba correctly recognizes names, which increase precision of NER.  
+ 
 ## 2. Use regex to get names
 we use regular expression to find the name of and relations with biographee's family at the same time.  
 see [Use regex to extract kinship](https://github.com/richardyy1188/Information_Extraction_from_Biographies/wiki/Relation-Extraction#use-regex-to-extract-kinship)
