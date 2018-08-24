@@ -16,4 +16,4 @@ For example:
 # Problem
 + the event is environment event, may not have direct relation with biographee.
 + the event is about other people in biography but not biographee.
-![timeline_complete_and_simple](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/timeline_complete_and_simple.png)
+![timeline_complete_and_simple](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/timeline_problems.png)
