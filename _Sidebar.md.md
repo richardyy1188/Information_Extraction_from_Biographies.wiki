@@ -9,4 +9,4 @@
 * [[Name Entity Recognition (NER)]]
 * [[Relation Extraction]]
 * [[Weighted Cooccurrence Rank]]
-* [[Automatic Timeline Generation]]
+* [[Timeline Generation]]
