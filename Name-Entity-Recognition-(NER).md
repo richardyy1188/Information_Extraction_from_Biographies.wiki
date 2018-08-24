@@ -3,7 +3,7 @@ Find out all names.
 # Process
 overview
 
-![diagram of proposed NER method](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/proposed-NER-method-overview.png)
+![diagram of proposed NER method](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/NER_method_overview.png)
 
 ## 1. Use NER Tools to get names
 Use as many NER tools as we can, to increase recall of NER.  
