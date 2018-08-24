@@ -5,7 +5,7 @@ To rank the depth of the cooccurrence relations.
 ## 1. Tag the position of names
 We set the positions of sentences according to different delimiters (`，`  `。`  `。/n/n`) with their gap distances setted (`，`: a, `。`: b, `。/n/n`: c). Then tag the position of every name according to the position of sentence it locates. Take `a=1, b=2, c=3` for example
 
-![position_tagging_example](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/coccourrence_position_tagging.png)
+![position_tagging_example](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/cooccourrence_position_tagging.png)
 
 ## 2. Count distances between every two names
 ![distances_example](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/cooccurrence_distance.png)
@@ -19,8 +19,8 @@ Calculate the scores using this formula.
 + In repeated cooccurrence, the one with less score get more depreciation, because cooccurrence with less distance should be the main part of the relation of the two people.  
   
 Take `α = 0.6, k = 4` for example, the result will be
-
-！[coo_result](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/cooccurrence_result.png)
+   
+![use1](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/cooccurrence_result.png)
 
 # Use of weighted cooccurrence rank
 ## 1. Know really important cooccurrences
