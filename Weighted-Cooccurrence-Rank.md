@@ -35,4 +35,8 @@ Extend the previous example, if we take the first three rank, we can find that "
 ![use2](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/cooccurrence_find_relation_use.png) 
 
 # Problem
-We still can tell how should we set the parameters(a, b, c, k, α).
+## 1. Setting of the parameters
+We still can't tell how should we set the parameters(a, b, c, k, α) to get the best or better result for someone's use.
+
+## 2. Correctness of assumption
+We assume that the depth or importance of cooccurrence is "only" based on distance in the article, but we may need to take more factors into account.
