@@ -5,10 +5,7 @@ Besides the mainstream method, use methods specialized for biography as auxiliar
 ## Use dependency grammar to extract relations
 We found that in _Extended Taipei Gazetteers_ (maybe also other biography), often omit biographee's name in the text. So the base SVO structure in Chinese could become S V (O is biographee and omitted) or (S is biographee and omitted) V O, take biography of "王世慶" for example.
 
-| Principle | Text | Result Relations |
-| --------- | ---- | --------------- |
-| V + O | 民國56年（1967）先後**訪問** *陳逢源* 、 *黃旺成* 兩位先生。 | 王世慶 **訪問** 陳逢源<br/>王世慶 **訪問** 黃旺成|
-| S + O | 在 *林熊祥* 、 *林衡立* 等人 **鼓勵** 下 | 林熊祥 **鼓勵** 王世慶<br/>林衡立 **鼓勵** 王世慶 |
+![ripgrep example](https://github.com/richardyy1188/Information_Extraction_from_Biographies/blob/master/Explanation-Material/relation_sentence_structure.png)
   
 Thus we can parse for dependency grammar and find these sentence structure, then we can get relation with biographee.
 
